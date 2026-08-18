@@ -1,0 +1,6 @@
+{
+  "name": "Hair Glossy Luxury Unisex Salon",
+  "description": "Ultra-premium luxury salon website for Hair Glossy Luxury Unisex Salon featuring signature services, gloss color edits, style edits, before/after transformation slider, gallery, and pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
